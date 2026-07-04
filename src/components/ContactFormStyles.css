@@ -1,0 +1,86 @@
+.form-container {
+  margin: 5rem 6rem;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.form-container h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #222;
+  margin-bottom: 3rem;
+}
+
+.form-container form {
+  padding-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  width: 600px;
+  max-width: 100%;
+  gap: 20px;
+}
+
+.form-container input, 
+.form-container textarea {
+  width: 100%;
+  padding: 1rem 1.5rem;
+  outline: none;
+  background: #f4f4f4;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1.05rem;
+  color: #333;
+  transition: all 0.25s ease;
+}
+
+/* Changes border color dynamically when user clicks into fields */
+.form-container input:focus, 
+.form-container textarea:focus {
+  background: #fff;
+  border-color: #01959a;
+  box-shadow: 0 0 0 4px rgba(1, 149, 154, 0.1);
+}
+
+.form-container textarea {
+  resize: none;
+}
+
+.form-container button {
+  display: inline-block;
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #fff;
+  background: #222;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.form-container button:hover {
+  background: #01959a;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(1, 149, 154, 0.3);
+}
+
+/* Mobile Layout Scaling overrides */
+@media screen and (max-width: 850px) {
+  .form-container {
+    margin: 4rem 2rem;
+  }
+
+  .form-container h1 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+  }
+
+  .form-container form {
+    width: 100%;
+  }
+}

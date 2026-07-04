@@ -1,0 +1,123 @@
+.about-container {
+  margin: 5rem 6rem;
+  font-family: "Poppins", sans-serif;
+}
+
+.about-intro {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 4rem auto;
+}
+
+.about-intro h2 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: #222;
+  position: relative;
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+/* Elegant bottom accent line under title */
+.about-intro h2::after {
+  content: '';
+  position: absolute;
+  width: 50px;
+  height: 4px;
+  background-color: #01959a;
+  bottom: -5px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 2px;
+}
+
+.about-intro p {
+  font-size: 1.15rem;
+  color: #666;
+  line-height: 1.6;
+}
+
+/* Grid Matrix Layout */
+.about-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* Individual Premium Container Cards */
+.about-card {
+  display: flex;
+  align-items: flex-start;
+  background: #ffffff;
+  padding: 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+  border-left: 6px solid #222; /* Sleek dynamic left side accent border */
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* Highlights the targeted asset row beautifully on cursor hover */
+.about-card:hover {
+  transform: translateX(10px); /* Smooth slight nudge animation */
+  border-left-color: #01959a;  /* Transitions border color to vibrant teal */
+  box-shadow: 0 15px 35px rgba(1, 149, 154, 0.08);
+}
+
+/* Icon Container Boxes */
+.icon-box {
+  background: #f0fdfa;
+  color: #01959a;
+  width: 60px;
+  height: 60px;
+  min-width: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+  margin-right: 25px;
+  font-size: 1.6rem;
+  transition: all 0.3s ease;
+}
+
+.about-card:hover .icon-box {
+  background: #01959a;
+  color: #fff;
+  transform: rotate(-5deg) scale(1.05);
+}
+
+.card-content h3 {
+  font-size: 1.6rem;
+  color: #222;
+  font-weight: 700;
+  margin-bottom: 0.6rem;
+  margin-top: 0;
+}
+
+.card-content p {
+  font-size: 1.05rem;
+  color: #555;
+  line-height: 1.7;
+  text-align: justify;
+  margin: 0;
+}
+
+/* Mobile responsive breakpoints */
+@media screen and (max-width: 850px) {
+  .about-container {
+    margin: 4rem 2rem;
+  }
+
+  .about-intro h2 {
+    font-size: 2.2rem;
+  }
+
+  .about-card {
+    flex-direction: column;
+    padding: 2rem;
+  }
+
+  .icon-box {
+    margin-right: 0;
+    margin-bottom: 20px;
+  }
+}

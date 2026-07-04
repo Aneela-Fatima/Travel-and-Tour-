@@ -1,0 +1,91 @@
+.s-details-container {
+  margin: 5rem 6rem;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+
+.s-details-container h2 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #222;
+}
+
+.s-subtitle {
+  color: #666;
+  font-size: 1.1rem;
+  margin-top: 0.5rem;
+  margin-bottom: 3.5rem;
+}
+
+.s-grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.s-box {
+  flex: 1;
+  background: #fff;
+  padding: 2.5rem 1.5rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.03);
+  transition: all 0.3s ease;
+  border: 1px solid #f0f0f0;
+}
+
+.s-box:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(1, 149, 154, 0.1);
+  border-color: #f0fdfa;
+}
+
+.s-box i {
+  font-size: 2.5rem;
+  color: #01959a;
+  background: #f0fdfa;
+  width: 70px;
+  height: 70px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  margin-bottom: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.s-box:hover i {
+  background: #01959a;
+  color: #fff;
+}
+
+.s-box h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 0.8rem;
+}
+
+.s-box p {
+  font-size: 0.95rem;
+  color: #666;
+  line-height: 1.6;
+}
+
+/* Responsive configurations */
+@media screen and (max-width: 1000px) {
+  .s-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 25px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .s-details-container {
+    margin: 4rem 2rem;
+  }
+  
+  .s-grid {
+    grid-template-columns: 1fr;
+  }
+}

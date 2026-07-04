@@ -1,0 +1,96 @@
+.destination {
+  margin: 4rem 6rem;
+  text-align: center;
+}
+
+.destination h1 {
+  font-size: 3rem;
+  color: #222;
+}
+
+.destination p {
+  color: #616161;
+  font-size: 1.1rem;
+  margin-top: 0.5rem;
+}
+
+/* Master Layout Row structure */
+.first-des {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 4.5rem;
+  gap: 60px;
+}
+
+/* Alternate Inverted Layout Row structure */
+.first-des-reverse {
+  display: flex;
+  flex-direction: row-reverse; /* Inverts placement sequence easily */
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 4.5rem;
+  gap: 60px;
+}
+
+.des-text {
+  width: 45%;
+  text-align: start;
+}
+
+.des-text h2 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #2b2b2b;
+  padding-bottom: 1rem;
+}
+
+.des-text p {
+  font-size: 1.15rem;
+  color: #333;
+  line-height: 1.7;
+  text-align: justify;
+}
+
+/* Double Image Grid Blocks */
+.image {
+  position: relative;
+  width: 50%;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.image img {
+  width: 49%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.image img:hover {
+  transform: translateY(-5px);
+}
+
+/* Media Breakpoints for Tablets and Phones */
+@media screen and (max-width: 850px) {
+  .destination {
+    margin: 4rem 2rem;
+  }
+
+  .first-des, .first-des-reverse {
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 3rem;
+  }
+
+  .des-text, .image {
+    width: 100%;
+  }
+
+  .image img {
+    height: 250px;
+  }
+}
